@@ -57,7 +57,7 @@
 - 程序设计基础
   - [CS61A](https://cs61a.org/) - Python 入门与抽象 - 入门/英文 - Python, 课程
   - [MIT 6.0001/6.0002](https://ocw.mit.edu/) - 计算思维与数据科学入门 - 入门/英文 - Python, 数据
-  - [TheoremOS Lean 4 入门练习](https://app.theoremos.top/practice.html?lang=zh) - 在浏览器回放左右加零的 Lean 检查，练习读报错、区分定义化简与引理证明，无需登录 - 入门 - Lean, 实践, 中文.
+  - [TheoremOS Lean 4 证明练习](https://app.huggingmath.com/practice.html?lang=zh) - 通过康托尔定理练习读懂 Lean 的类型错误，对照保存的检查结果修正单射证明，无需登录 - 进阶 - Lean, 实践, 中文.
 - 系统与网络
   - [MIT 6.S081/6.828](https://pdos.csail.mit.edu/6.S081/) - 操作系统实践，xv6 实验 - 进阶/英文 - OS, 实验
   - [CS144](https://cs144.github.io/) - 计算机网络，手写 TCP - 进阶/英文 - 网络, 实验
